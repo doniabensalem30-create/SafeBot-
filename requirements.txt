@@ -1,0 +1,6 @@
+pyserial ==3.5
+dlib
+face_recognition
+opencv-python
+numpy
+bcrypt

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href='https://unpkg.com/boxicons@2.0.9/css/boxicons.min.css' rel='stylesheet'>
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/schedule.css">
+
+<title>Employee Schedule</title>
+</head>
+
+<body>
+
+<div id="sidebar-container"></div>
+
+<section id="content">
+
+<nav>
+<i class='bx bx-menu'></i>
+
+<form>
+<div class="form-input">
+<input type="search" placeholder="Search employee...">
+<button><i class='bx bx-search'></i></button>
+</div>
+</form>
+
+<a href="#" class="profile">
+<img src="img/people.png">
+</a>
+</nav>
+
+<main>
+
+<div class="head-title">
+<h1>Employee Schedule</h1>
+</div>
+
+<div class="table-container">
+<div class="history-search">
+
+	<input type="text" id="searchInput" placeholder="Search employee...">
+
+	<i class='bx bx-search'></i>
+
+</div>
+<table>
+
+<thead>
+<tr>
+<th>Employee</th>
+<th>Check In</th>
+<th>Check Out</th>
+<th>Shift</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td class="employee">
+<img src="img/people.png">
+<span>John Doe</span>
+</td>
+
+<td>
+<input type="time" value="08:00">
+</td>
+
+<td>
+<input type="time" value="17:00">
+</td>
+
+<td>
+<select>
+<option>Morning Shift</option>
+<option>Night Shift</option>
+<option>Online Shift</option>
+</select>
+</td>
+
+<td>
+<button class="save-btn">
+<i class='bx bx-save'></i>
+</button>
+</td>
+</tr>
+
+<tr>
+<td class="employee">
+<img src="img/people.png">
+<span>Sarah Ali</span>
+</td>
+
+<td>
+<input type="time" value="09:00">
+</td>
+
+<td>
+<input type="time" value="18:00">
+</td>
+
+<td>
+<select>
+<option>Morning Shift</option>
+<option selected>Night Shift</option>
+<option>Online Shift</option>
+</select>
+</td>
+
+<td>
+<button class="save-btn">
+<i class='bx bx-save'></i>
+</button>
+</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</main>
+
+</section>
+
+<script src="js/include.js"></script>
+<script src="js/schedule.js"></script>
+
+</body>
+</html>

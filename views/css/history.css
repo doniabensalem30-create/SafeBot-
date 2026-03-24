@@ -1,0 +1,92 @@
+.table-container{
+	background: var(--light);
+	padding: 25px;
+	border-radius: 20px;
+	margin-top: 30px;
+	box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+table{
+	width: 100%;
+	border-collapse: collapse;
+}
+
+thead{
+	border-bottom: 2px solid var(--grey);
+}
+
+th{
+	text-align: left;
+	padding: 15px;
+	font-weight: 600;
+	color: var(--dark);
+}
+
+td{
+	padding: 15px;
+	vertical-align: middle;
+}
+
+.employee{
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.employee img{
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+}
+
+/* STATUS BADGES */
+.status{
+	padding: 6px 14px;
+	border-radius: 20px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.status.present{
+	background: var(--light-blue);
+	color: var(--blue);
+}
+
+.status.late{
+	background: var(--light-orange);
+	color: var(--orange);
+}
+
+.status.absent{
+	background: #ffe0e0;
+	color: var(--red);
+}
+/* SEARCH BAR */
+
+.history-search{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background: var(--grey);
+	border-radius: 12px;
+	padding: 10px 15px;
+	margin-bottom: 20px;
+	position: relative;
+}
+
+.history-search input{
+	width: 100%;
+	border: none;
+	outline: none;
+	background: transparent;
+	font-family: var(--poppins);
+	font-size: 14px;
+	color: var(--dark);
+}
+
+.history-search i{
+	position: absolute;
+	right: 15px;
+	color: var(--dark-grey);
+	font-size: 18px;
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href='https://unpkg.com/boxicons@2.0.9/css/boxicons.min.css' rel='stylesheet'>
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/history.css">
+
+<title>Attendance History</title>
+</head>
+
+<body>
+
+<div id="sidebar-container"></div>
+
+<section id="content">
+
+<nav>
+<i class='bx bx-menu'></i>
+
+<form>
+<div class="form-input">
+<input type="search" id="searchInput" placeholder="Search employee...">
+<button type="button"><i class='bx bx-search'></i></button>
+</div>
+</form>
+
+<a href="#" class="profile">
+<img src="img/people.png">
+</a>
+</nav>
+
+<main>
+
+<div class="head-title">
+<h1>Attendance History</h1>
+</div>
+
+<div class="table-container">
+
+    <div class="history-search">
+
+	<input type="text" id="searchInput" placeholder="Search employee...">
+
+	<i class='bx bx-search'></i>
+
+</div>
+
+<table>
+
+<thead>
+<tr>
+<th>Employee</th>
+<th>Date</th>
+<th>Check In</th>
+<th>Check Out</th>
+<th>Total Hours</th>
+<th>Status</th>
+</tr>
+</thead>
+
+<tbody id="historyTable">
+
+<!-- JS fills here -->
+
+</tbody>
+
+</table>
+
+</div>
+
+</main>
+
+</section>
+
+<script src="js/include.js"></script>
+<script src="js/history.js"></script>
+
+</body>
+</html>
